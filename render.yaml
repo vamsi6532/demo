@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: event-registration
+    runtime: python
+    plan: free
+    buildCommand: python --version
+    startCommand: python web.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: SEED_DEMO        # load demo data on a fresh database
+        value: "1"
